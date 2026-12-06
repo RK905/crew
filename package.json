@@ -1,0 +1,17 @@
+{
+  "name": "crew",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personas for a team of agents. Baton carries the shared facts.",
+  "type": "module",
+  "bin": {
+    "crew": "./bin/crew.js"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "dependencies": {
+    "@geeksdobyte/baton-cli": "0.1.0",
+    "yaml": "^2.6.1"
+  }
+}
