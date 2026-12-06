@@ -23,7 +23,8 @@ npx crew brief builder
 The skill works with Claude Code and any harness that loads `SKILL.md`.
 
 ```sh
-cp -r skills/crew ~/.claude/skills/
+git clone https://github.com/RK905/crew /tmp/crew
+cp -r /tmp/crew/skills/crew ~/.claude/skills/
 ```
 
 For one project, copy `skills/crew` into `<project>/.claude/skills/`. Point any other harness at `skills/crew/SKILL.md`.
